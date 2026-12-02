@@ -1,0 +1,30 @@
+
+/* UFBA presentation theme */
+
+.reveal {
+  font-family: Arial, sans-serif;
+  color: #545454;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #9B2677;
+  font-weight: bold;
+}
+
+.reveal strong {
+  color: #9B2677;
+}
+
+.reveal a {
+  color: #E67E22;
+}
+
+.reveal ul li::marker {
+  color: #E67E22;
+}
+
+.reveal .slide-number {
+  color: #545454;
+}
